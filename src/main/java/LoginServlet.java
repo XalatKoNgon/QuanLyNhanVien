@@ -10,7 +10,7 @@ import java.io.IOException;
 @WebServlet("/login")
 public class LoginServlet extends HttpServlet {
 
-    // GET: Dùng để hiện trang Login hoặc Xử lý Logout
+    // GET: Dùng để hiện trang Login hoặc Xử lý Logout sssss
     @Override
     protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
         String action = req.getParameter("action");
